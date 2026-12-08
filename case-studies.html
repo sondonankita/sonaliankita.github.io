@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case studies | Sonali Ankita</title>
+<meta name="description" content="Five AI engagements by Sonali Ankita, each shown as a live diagram: agentic AI, predictive simulation, GenAI search, enterprise data engineering and executive enablement.">
+<meta property="og:title" content="Case studies | Sonali Ankita">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070B10;--surface:#0D141A;--card:#101921;--line:#1B2832;--text:#E7EFF3;--muted:#8CA0AC;--teal:#2DD4BF;--emerald:#34D399;--deep:#0F766E}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.head{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.topbar{position:sticky;top:0;z-index:100;height:60px;background:rgba(7,11,16,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 1px 24px rgba(45,212,191,.06)}
+.topbar .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px}
+.pill{font-size:11px;font-weight:500;padding:3px 10px;border-radius:99px;color:#99f6e4;background:rgba(45,212,191,.1);border:1px solid rgba(45,212,191,.3)}
+.nav{display:flex;align-items:center;gap:26px;font-size:14px;color:var(--muted)}
+.nav a:hover,.nav a.cur{color:var(--text)}
+.btn{display:inline-block;font-weight:600;font-size:14px;padding:11px 20px;border-radius:10px;border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;text-align:center}
+.btn-p{background:linear-gradient(135deg,var(--deep),#0D9488);color:#fff;box-shadow:0 0 22px rgba(45,212,191,.22)}
+.btn-p:hover{box-shadow:0 0 32px rgba(45,212,191,.4)}
+.btn-g{border-color:#2a3a46;color:var(--text);background:transparent}
+.btn-g:hover{border-color:var(--teal);color:var(--teal)}
+.hero{padding:56px 0 40px;background:radial-gradient(55% 90% at 85% 0%,rgba(45,212,191,.14),transparent 65%),linear-gradient(180deg,#0A1117,var(--bg))}
+.hero a.back{font-size:13px;color:var(--muted)}.hero a.back:hover{color:var(--teal)}
+h1{margin-top:14px;font-size:clamp(28px,4vw,44px);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.hero p{margin-top:12px;color:var(--muted);max-width:620px;font-size:17px}
+
+/* explorer */
+.ex{display:grid;grid-template-columns:300px 1fr;gap:24px;padding:36px 0 20px;align-items:start}
+.list{display:flex;flex-direction:column;gap:10px;position:sticky;top:80px}
+.it{display:block;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:.25s}
+.it small{display:block;font-size:11.5px;color:var(--teal);font-weight:600}
+.it b{display:block;margin-top:2px;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:15px;line-height:1.35}
+.it:hover{border-color:rgba(45,212,191,.45)}
+.it.on{border-color:var(--teal);background:linear-gradient(160deg,#0E2A2D,#0A1920);box-shadow:0 0 30px rgba(45,212,191,.16)}
+.stage{background:linear-gradient(180deg,#0D151B,#0A1116);border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:0 0 60px rgba(45,212,191,.05);min-width:0}
+.stage .tag{font-size:12.5px;font-weight:600;color:var(--teal)}
+.stage h2{margin-top:4px;font-size:clamp(22px,3vw,30px);font-weight:800;letter-spacing:-.015em}
+.stage .d{margin-top:10px;color:var(--muted);max-width:640px}
+.vz{margin-top:22px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.015);padding:14px}
+.vz svg{display:block;width:100%;height:auto;font-family:Inter,system-ui,sans-serif}
+.kpis{display:flex;gap:14px;flex-wrap:wrap;margin-top:18px}
+.kpi{flex:1 1 200px;border:1px solid rgba(45,212,191,.3);background:rgba(45,212,191,.05);border-radius:14px;padding:14px 18px}
+.kpi b{display:block;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:30px;font-weight:800;color:var(--emerald);text-shadow:0 0 18px rgba(52,211,153,.35);font-variant-numeric:tabular-nums}
+.kpi span{font-size:13px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{font-size:13px;padding:4px 12px;border-radius:99px;color:#c9f5ee;background:rgba(45,212,191,.08);border:1px solid rgba(45,212,191,.2)}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.dots{display:flex;gap:8px;align-items:center}
+.dt{position:relative;width:9px;height:9px;padding:0;border:0;border-radius:99px;background:#2a3a46;cursor:pointer;transition:.3s}
+.dt::after{content:'';position:absolute;inset:-8px}
+.dt.on{width:26px;background:var(--teal);box-shadow:0 0 10px var(--teal)}
+.fb{display:flex;gap:10px}
+
+/* svg parts */
+.bx{fill:#101B22;stroke:#223540;stroke-width:1.2}
+.bx.hi{stroke:#2DD4BF;fill:#10272D;filter:drop-shadow(0 0 10px rgba(45,212,191,.4))}
+.tt{fill:#E7EFF3;font:700 13px 'Plus Jakarta Sans',system-ui,sans-serif}
+.ss{fill:#8CA0AC;font-size:10.5px}
+.ln{fill:none;stroke:#2f6f6a;stroke-width:1.5;stroke-dasharray:5 5;animation:dash 1s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-10}}
+.pk{fill:#5eead4;filter:drop-shadow(0 0 5px #2DD4BF)}
+.dotp{fill:#2DD4BF;animation:pul 2s ease-in-out infinite}
+@keyframes pul{50%{opacity:.35}}
+.cell{fill:#2DD4BF;opacity:.12;animation:wave 3.2s ease-in-out infinite}
+@keyframes wave{40%{opacity:.85}}
+.rs{fill:#2DD4BF;opacity:.55}
+.fade{opacity:0;animation:fin .6s ease forwards}
+@keyframes fin{to{opacity:1}}
+.bar{height:12px;border-radius:99px;background:#16222b;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--deep),var(--teal));width:100%;transition:width 1.4s cubic-bezier(.2,.8,.3,1)}
+.bar i.cut{width:100%}
+.bl{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);margin:10px 0 6px}
+.cta{margin:44px 0 70px;border:1px solid rgba(45,212,191,.35);border-radius:18px;padding:32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;background:radial-gradient(60% 120% at 50% 0%,rgba(45,212,191,.12),transparent 70%),var(--surface)}
+.cta h2{font-size:clamp(20px,2.6vw,26px);max-width:520px}
+footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;font-size:12px;color:#5b6d78}
+@media(max-width:900px){.ex{grid-template-columns:1fr}.list{position:static;display:grid;grid-template-columns:1fr 1fr;gap:8px}.it{padding:11px 12px}.it b{font-size:13.5px}.nav a:not(.btn){display:none}.pill{display:none}.stage{padding:20px 16px}}
+@media(max-width:480px){.wrap{padding:0 18px}.btn{padding:10px 14px;font-size:13px}.logo{font-size:16px}.list{grid-template-columns:1fr}.fb,.fb .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.pk{display:none}.cell{opacity:.5}.fade{opacity:1}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a href="index.html" class="logo"><span>Sonali Ankita</span><span class="pill">AI Solutions Architect</span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html#lifecycle">Lifecycle</a><a href="index.html#outcomes">Outcomes</a><a class="cur" href="case-studies.html" aria-current="page">Case studies</a><a href="index.html#stack">Stack</a>
+    <a href="index.html#contact" class="btn btn-p">Book a Strategy Call</a>
+  </nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <a class="back" href="index.html">&larr; Back to home</a>
+  <h1>Case studies</h1>
+  <p>Five engagements across four regions, each shown as it works: what flows in, what the system does, and the result.</p>
+</div></section>
+<div class="wrap">
+  <div class="ex">
+    <div class="list" id="list" role="tablist" aria-label="Case studies"></div>
+    <article class="stage" id="stage" aria-live="polite"></article>
+  </div>
+  <div class="cta"><h2>Have a similar problem? Let’s work out if it’s worth building.</h2><a href="index.html#contact" class="btn btn-p">Book a Strategy Call</a></div>
+</div>
+</main>
+<footer>© <span id="yr"></span> Sonali Ankita. All rights reserved.</footer>
+
+<script>
+const E='<svg viewBox="0 0 640 230" role="img" aria-label="';
+/* -------- visuals -------- */
+function vEngine(){
+  let dots='',pk='';
+  for(let i=0;i<8;i++){const y=22+i*26;
+    dots+=`<circle class="dotp" cx="40" cy="${y}" r="5" style="animation-delay:${i*.2}s"/><path class="ln" d="M46 ${y}L230 115"/>`;
+    pk+=`<circle class="pk" r="3"><animateMotion dur="2.6s" begin="-${(i*.32).toFixed(2)}s" repeatCount="indefinite" path="M46 ${y}L230 115"/></circle>`;}
+  return E+`Eight APAC regions feed an agentic engine that produces executive-ready insights">${dots}
+  <text class="ss" x="40" y="226" text-anchor="middle">8 APAC regions</text>
+  <rect class="bx hi" x="230" y="65" width="140" height="100" rx="16"/><text class="tt" x="300" y="108" text-anchor="middle">Agentic engine</text><text class="ss" x="300" y="128" text-anchor="middle">automated pre-analytics</text>
+  <path class="ln" d="M370 115H470"/><rect class="bx" x="470" y="75" width="150" height="80" rx="14"/><text class="tt" x="545" y="112" text-anchor="middle">Executive-ready</text><text class="tt" x="545" y="130" text-anchor="middle">insights</text>
+  ${pk}<circle class="pk" r="3.5"><animateMotion dur="1.6s" repeatCount="indefinite" path="M370 115H470"/></circle></svg>`;}
+function vAttr(){
+  let cells='';
+  for(let r=0;r<5;r++)for(let c=0;c<7;c++)cells+=`<rect class="cell" x="${24+c*46}" y="${22+r*40}" width="38" height="32" rx="7" style="animation-delay:${((c+r)*.18).toFixed(2)}s"/>`;
+  const pill=(y,t)=>`<rect class="bx" x="380" y="${y}" width="230" height="34" rx="10"/><text class="tt" x="396" y="${y+22}" style="font-size:12.5px">${t}</text>`;
+  return E+`A seven by five simulation grid testing retention strategies">${cells}
+  <text class="ss" x="165" y="226" text-anchor="middle">7×5 framework: strategies tested before spend</text>
+  <text class="tt" x="380" y="40" style="font-size:16px">Simulate first, spend later</text>
+  ${pill(62,'Random Survival Forests')}${pill(108,'Survival analysis')}${pill(154,'Sentiment analytics')}</svg>`;}
+function vSource(){
+  let d='';
+  for(let r=0;r<6;r++)for(let c=0;c<4;c++)d+=`<circle class="dotp" cx="${28+c*26}" cy="${30+r*34}" r="4.5" style="animation-delay:${((r+c)*.15).toFixed(2)}s"/>`;
+  const bx=(x,t,s,h)=>`<rect class="bx ${h||''}" x="${x}" y="85" width="108" height="60" rx="12"/><text class="tt" x="${x+54}" y="112" text-anchor="middle" style="font-size:12px">${t}</text><text class="ss" x="${x+54}" y="128" text-anchor="middle">${s}</text>`;
+  return E+`Resumes flow through vector search, skills extraction and AI ranking to a shortlist">${d}
+  <text class="ss" x="66" y="226" text-anchor="middle">across 8 APAC regions</text>
+  <path class="ln" d="M130 115H160"/>${bx(160,'Vector search','semantic match')}<path class="ln" d="M268 115H290"/>${bx(290,'Skills','extraction')}<path class="ln" d="M398 115H420"/>${bx(420,'AI ranking','best fit first','hi')}<path class="ln" d="M528 115H548"/>
+  <rect class="bx hi" x="548" y="90" width="76" height="50" rx="12"/><text class="tt" x="586" y="120" text-anchor="middle" style="font-size:12px">Shortlist</text>
+  <circle class="pk" r="3.5"><animateMotion dur="3s" repeatCount="indefinite" path="M130 115H548"/></circle><circle class="pk" r="3.5"><animateMotion dur="3s" begin="-1.5s" repeatCount="indefinite" path="M130 115H548"/></circle></svg>
+  <div class="bl"><span>Manual sourcing effort</span><span>Up to 65% less</span></div><div class="bar"><i id="eff"></i></div>`;}
+function vBI(){
+  let t='';
+  for(let i=0;i<7;i++)t+=`<rect class="cell" x="${50+i*76}" y="150" width="64" height="44" rx="10" style="animation-delay:${(i*.3).toFixed(2)}s"/><text class="tt" x="${82+i*76}" y="178" text-anchor="middle" style="font-size:14px">${i+1}</text>`;
+  const bx=(x,a,b,h)=>`<rect class="bx ${h||''}" x="${x}" y="18" width="170" height="64" rx="12"/><text class="tt" x="${x+85}" y="46" text-anchor="middle" style="font-size:12.5px">${a}</text><text class="ss" x="${x+85}" y="64" text-anchor="middle">${b}</text>`;
+  return E+`Azure pipelines using PySpark feed executive analytics across seven business functions">${bx(40,'Azure pipelines','Data Factory · Synapse')}<path class="ln" d="M210 50H235"/>${bx(235,'PySpark · Pandas','transform at scale')}<path class="ln" d="M405 50H430"/>${bx(430,'Executive analytics','one view for leaders','hi')}
+  <path class="ln" d="M515 82V150"/><circle class="pk" r="3.5"><animateMotion dur="2s" repeatCount="indefinite" path="M515 82V150"/></circle>${t}
+  <text class="ss" x="320" y="216" text-anchor="middle">7 business functions · FMCG/CPG brands in North America and UKI</text></svg>`;}
+function vPharma(){
+  const reg=(y,t)=>`<rect class="bx" x="24" y="${y}" width="150" height="50" rx="12"/><text class="tt" x="99" y="${y+31}" text-anchor="middle" style="font-size:12.5px">${t}</text>`;
+  const st=(x,a,b,h)=>`<rect class="bx ${h||''}" x="${x}" y="80" width="130" height="70" rx="14"/><text class="tt" x="${x+65}" y="111" text-anchor="middle" style="font-size:12.5px">${a}</text><text class="ss" x="${x+65}" y="130" text-anchor="middle">${b}</text>`;
+  return E+`C-suite leaders in North America and Australia move from workshop to design to building AI workflows">${reg(50,'North America')}${reg(130,'Australia')}
+  <path class="ln" d="M174 75L230 115M174 155L230 115"/>${st(230,'Workshop','C-suite leaders')}<path class="ln" d="M360 115H390"/>${st(390,'Design','practical AI workflows')}<path class="ln" d="M520 115H545"/>
+  <rect class="bx hi" x="545" y="80" width="80" height="70" rx="14"/><text class="tt" x="585" y="111" text-anchor="middle" style="font-size:12.5px">Build</text><text class="ss" x="585" y="130" text-anchor="middle">themselves</text>
+  <circle class="pk" r="3.5"><animateMotion dur="3s" repeatCount="indefinite" path="M174 75L230 115H545"/></circle><circle class="pk" r="3.5"><animateMotion dur="3s" begin="-1.5s" repeatCount="indefinite" path="M174 155L230 115H545"/></circle></svg>`;}
+
+const C=[
+{id:'intelligence-engine',tag:'Agentic AI',t:'Enterprise Intelligence Engine',d:'Productionised across 8 APAC regions; automated pre-analytics and executive-ready insights for leadership.',v:vEngine,k:[['$',56,'/mo','Inference cost'],['~$',300,'K','Revenue impact']],c:['Agentic AI','LLM inference','8 APAC regions']},
+{id:'attrition-simulation',tag:'Predictive + simulation',t:'Attrition Agent-Based Simulation',d:'7×5 framework using Random Survival Forests, survival analysis, and sentiment analytics to test retention strategies before spending on them.',v:vAttr,k:[['~',10,'%','Better retention'],['~',20,'%','Cost saved']],c:['Random Survival Forests','Survival analysis','Sentiment analytics','Mesa']},
+{id:'candidate-sourcing',tag:'GenAI search',t:'AI Candidate Sourcing Engine',d:'Vector semantic search, resume intelligence, skills extraction, and AI ranking across 8 APAC regions.',v:vSource,k:[['Up to ',65,'%','Less manual effort'],['',8,'','APAC regions']],c:['Vector search','Skills extraction','AI ranking','8 APAC regions']},
+{id:'enterprise-bi',tag:'Data engineering',t:'Enterprise BI & Big Data',d:'Azure data pipelines (PySpark, Python, Pandas) powering executive analytics across 7 business functions for leading FMCG/CPG brands in North America and UKI.',v:vBI,k:[['',7,'','Business functions automated']],c:['Azure','PySpark','Python','Pandas']},
+{id:'pharma-enablement',tag:'Executive enablement',t:'AI Strategy for Global Pharma',d:'Hands-on workshops for C-suite leaders in North America and Australia to design and build practical AI workflows.',v:vPharma,k:[['',2,'','Regions of C-suite enablement']],c:['Workshops','AI workflows','North America','Australia']}];
+
+const list=document.getElementById('list'),stage=document.getElementById('stage');
+let cur=0;
+C.forEach((c,i)=>{const b=document.createElement('button');b.className='it';b.type='button';b.setAttribute('role','tab');b.innerHTML=`<small>${c.tag}</small><b>${c.t}</b>`;b.onclick=()=>go(i,true);list.appendChild(b)});
+function count(el){
+  const to=+el.dataset.to,pre=el.dataset.pre,suf=el.dataset.suf;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=pre+to+suf;return}
+  const t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1000),e=1-Math.pow(1-p,3);el.textContent=pre+Math.round(to*e)+suf;if(p<1)requestAnimationFrame(f)})(t0);
+}
+function go(i,hash){
+  cur=(i+C.length)%C.length;const c=C[cur];
+  [...list.children].forEach((b,k)=>{b.classList.toggle('on',k===cur);b.setAttribute('aria-selected',k===cur)});
+  stage.innerHTML=`<div class="tag">${c.tag}</div><h2>${c.t}</h2><p class="d">${c.d}</p>
+  <div class="vz">${c.v()}</div>
+  <div class="kpis">${c.k.map(k=>`<div class="kpi"><b data-pre="${k[0]}" data-to="${k[1]}" data-suf="${k[2]}">${k[0]}0${k[2]}</b><span>${k[3]}</span></div>`).join('')}</div>
+  <div class="chips">${c.c.map(x=>`<span class="chip">${x}</span>`).join('')}</div>
+  <div class="foot"><div class="dots" id="dots"></div><div class="fb"><button class="btn btn-g" id="pv" type="button">Previous</button><button class="btn btn-g" id="nx" type="button">Next case</button><a class="btn btn-p" href="index.html#contact">Discuss a similar project</a></div></div>`;
+  stage.querySelectorAll('.kpi b').forEach(count);
+  const eff=document.getElementById('eff');if(eff){eff.style.width='100%';requestAnimationFrame(()=>requestAnimationFrame(()=>{eff.style.width='35%'}))}
+  const dots=document.getElementById('dots');C.forEach((_,k)=>{const d=document.createElement('button');d.type='button';d.className='dt'+(k===cur?' on':'');d.setAttribute('aria-label','Case '+(k+1));d.onclick=()=>go(k,true);dots.appendChild(d)});
+  document.getElementById('pv').onclick=()=>go(cur-1,true);document.getElementById('nx').onclick=()=>go(cur+1,true);
+  if(hash)history.replaceState(null,'','#'+c.id);
+}
+function fromHash(){const i=C.findIndex(c=>'#'+c.id===location.hash);go(i<0?0:i,false)}
+window.addEventListener('hashchange',fromHash);fromHash();
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
