@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sonali Ankita | AI Solutions Architect</title>
+<meta name="description" content="Sonali Ankita is an ex-Deloitte Manager and AI Solutions Architect. Explore the AI lifecycle she delivers, from strategy to production agents, across four regions.">
+<meta property="og:title" content="Sonali Ankita | AI Solutions Architect">
+<meta property="og:description" content="Production AI agents, GenAI workflows and analytics for enterprise teams. Ex-Deloitte Manager, IIM Kozhikode MBA.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070B10;--surface:#0D141A;--card:#101921;--line:#1B2832;--text:#E7EFF3;--muted:#8CA0AC;--teal:#2DD4BF;--emerald:#34D399;--deep:#0F766E;--indigo:#818CF8;--cw:152px;--ch:236px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.head{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+section[id]{scroll-margin-top:72px}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:100;height:60px;background:rgba(7,11,16,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 1px 24px rgba(45,212,191,.06)}
+.topbar .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px}
+.pill{font-size:11px;font-weight:500;padding:3px 10px;border-radius:99px;color:#99f6e4;background:rgba(45,212,191,.1);border:1px solid rgba(45,212,191,.3)}
+.nav{display:flex;align-items:center;gap:26px;font-size:14px;color:var(--muted)}
+.nav a:hover{color:var(--text)}
+.btn{display:inline-block;font-weight:600;font-size:14px;padding:11px 20px;border-radius:10px;border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit}
+.btn-p{background:linear-gradient(135deg,var(--deep),#0D9488);color:#fff;box-shadow:0 0 22px rgba(45,212,191,.22)}
+.btn-p:hover{box-shadow:0 0 32px rgba(45,212,191,.4)}
+.btn-g{border-color:#2a3a46;color:var(--text);background:transparent}
+.btn-g:hover{border-color:var(--teal);color:var(--teal)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:72px 0 96px;background:radial-gradient(55% 70% at 88% 10%,rgba(45,212,191,.14),transparent 65%),radial-gradient(45% 60% at 0% 100%,rgba(129,140,248,.1),transparent 65%),linear-gradient(180deg,#0A1117,var(--bg))}
+.hero .wrap{max-width:1240px;display:grid;grid-template-columns:1.8fr 1fr;gap:40px;align-items:center}
+.eyebrow{display:inline-block;font-size:13px;color:#b6c6cf;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
+h1{margin-top:22px;font-size:clamp(30px,3.7vw,44px);line-height:1.15;font-weight:800;letter-spacing:-.02em}
+h1 em{font-style:normal;color:#10B981}
+.sub{margin-top:20px;font-size:17px;color:var(--muted);max-width:560px}
+.ctas{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+.trust{margin-top:26px;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#94a3b8}
+.portrait{position:relative;width:min(340px,78vw);aspect-ratio:1;margin:0 auto}
+.frame{position:relative;width:100%;height:100%;border-radius:32px;overflow:hidden;background:#111c24;display:grid;place-items:center;border:1px solid rgba(16,185,129,.4);box-shadow:0 25px 50px -12px rgba(0,0,0,.65),0 0 60px rgba(16,185,129,.18)}
+.frame b{font-family:'Plus Jakarta Sans';font-size:64px;color:#3b4f5c}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.tele{position:absolute;left:-44px;bottom:-32px;width:262px;padding:14px 16px 12px;border-radius:16px;background:rgba(15,23,42,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(51,65,85,.8);box-shadow:0 20px 40px -10px rgba(0,0,0,.65)}
+.th{display:flex;align-items:center;gap:8px;padding-bottom:10px;border-bottom:1px solid rgba(51,65,85,.8);font-size:10px;font-weight:600;letter-spacing:.12em;color:#cbd5e1}
+.dot{flex:none;width:8px;height:8px;border-radius:50%;background:#10B981;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(16,185,129,.6)}70%,100%{box-shadow:0 0 0 8px rgba(16,185,129,0)}}
+.tr{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:9px;font-size:12px}
+.tr span{color:#94a3b8}
+.tr b{font-family:'Plus Jakarta Sans';font-size:14px;font-variant-numeric:tabular-nums;color:#e2e8f0;white-space:nowrap}
+.tr b.g{color:#10B981}
+
+/* metrics */
+.metrics{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:-34px;position:relative;z-index:5}
+.m{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.m b{display:block;font-family:'Plus Jakarta Sans';font-size:26px;font-weight:800;color:var(--emerald);text-shadow:0 0 18px rgba(52,211,153,.35)}
+.m span{font-size:13px;color:var(--muted);line-height:1.4;display:block;margin-top:2px}
+
+/* lifecycle */
+.life{padding:84px 0 20px}
+.life h2,.sec h2{font-size:clamp(24px,3vw,34px);font-weight:800;letter-spacing:-.015em}
+.life p.lead,.sec p.lead{margin-top:10px;color:var(--muted);max-width:640px}
+.track{position:relative;margin-top:44px}
+.track::before{content:'';position:absolute;left:3%;right:3%;top:38px;height:2px;background:linear-gradient(90deg,transparent,var(--teal) 15%,var(--emerald) 85%,transparent);opacity:.4;box-shadow:0 0 14px var(--teal)}
+.row{position:relative;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}
+.fw{perspective:900px;height:var(--ch);cursor:pointer;animation:rise .6s ease both}
+.fw:nth-child(2){animation-delay:.07s}.fw:nth-child(3){animation-delay:.14s}.fw:nth-child(4){animation-delay:.21s}.fw:nth-child(5){animation-delay:.28s}.fw:nth-child(6){animation-delay:.35s}.fw:nth-child(7){animation-delay:.42s}
+@keyframes rise{from{opacity:0;transform:translateY(34px) scale(.94)}to{opacity:1;transform:none}}
+.fc{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .65s cubic-bezier(.4,.2,.2,1)}
+.fw:hover .fc,.fw:focus-visible .fc,.fw.on .fc{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:14px;border:1px solid var(--line);overflow:hidden}
+.front{background:linear-gradient(170deg,#121d26,#0D151C);display:flex;flex-direction:column;align-items:center;padding:18px 12px 14px;gap:10px;transition:border-color .3s,box-shadow .3s}
+.fw:hover .front,.fw.on .front{border-color:rgba(45,212,191,.6);box-shadow:0 0 30px rgba(45,212,191,.16)}
+.num{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;color:#041513;background:linear-gradient(135deg,var(--teal),var(--emerald));box-shadow:0 0 0 5px rgba(45,212,191,.12),0 0 20px rgba(45,212,191,.45)}
+.ic{width:34px;height:34px;color:var(--teal);margin-top:4px;filter:drop-shadow(0 0 8px rgba(45,212,191,.5))}
+.ct{font-size:14px;font-weight:700;text-align:center;line-height:1.3}
+.tag{margin-top:auto;font-size:11px;color:var(--muted);text-align:center;line-height:1.4;padding:5px 8px;border-radius:6px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07)}
+.hint{font-size:10px;color:var(--teal);opacity:0;transition:opacity .3s}
+.fw:hover .hint{opacity:1}
+.back{transform:rotateY(180deg);background:linear-gradient(160deg,#0E2A2D,#0A1920);border-color:rgba(45,212,191,.5);display:flex;flex-direction:column;padding:14px 11px;gap:8px}
+.bt{font-size:12px;font-weight:700;color:var(--teal);padding-bottom:7px;border-bottom:1px solid rgba(45,212,191,.25)}
+.tools{display:flex;flex-direction:column;gap:6px;flex:1}
+.tb{font:600 11px Inter,sans-serif;text-align:left;color:#cdf7ef;background:rgba(45,212,191,.08);border:1px solid rgba(45,212,191,.22);border-radius:7px;padding:7px 9px;cursor:pointer;transition:.2s}
+.tb:hover{background:rgba(45,212,191,.2);border-color:var(--teal);color:#fff;transform:translateX(3px)}
+.bc{font-size:10px;color:var(--muted);text-align:center;cursor:pointer}
+.bc:hover{color:var(--teal)}
+
+/* architecture */
+.arch{margin-top:40px;background:linear-gradient(180deg,#0D151B,#0A1116);border:1px solid var(--line);border-radius:18px;padding:22px 18px 18px;box-shadow:0 0 60px rgba(45,212,191,.05)}
+.asc{overflow-x:auto;perspective:1400px}
+.asc svg{display:block;width:100%;min-width:780px;height:auto;font-family:Inter,system-ui,sans-serif;transition:transform .3s ease-out;transform-style:preserve-3d}
+.bx{fill:#101B22;stroke:#223540;stroke-width:1.2;transition:stroke .4s,fill .4s,filter .4s}
+.src{fill:none;stroke:#2a3a46;stroke-width:1.2;stroke-dasharray:4 4}
+.nd{cursor:pointer;transition:opacity .6s,transform .6s;transition-delay:calc(var(--d,0)*.16s)}
+.nd .tt{fill:#E7EFF3;font:700 13px 'Plus Jakarta Sans',sans-serif}
+.nd .ss{fill:#8CA0AC;font-size:10.5px}
+.cn{fill:#041513;font:700 12px 'Plus Jakarta Sans',sans-serif}
+.nd.on .bx{stroke:#2DD4BF;fill:#10272D;filter:drop-shadow(0 0 12px rgba(45,212,191,.45))}
+.nd:hover .bx{stroke:#2DD4BF}
+.ln{fill:none;stroke:#2f6f6a;stroke-width:1.6;stroke-dasharray:5 5;animation:dash 1s linear infinite;transition:opacity .6s .9s}
+@keyframes dash{to{stroke-dashoffset:-10}}
+.tie{fill:none;stroke:#1f3a40;stroke-width:1.2;stroke-dasharray:2 5;transition:opacity .6s .6s}
+.pk{fill:#5eead4;filter:drop-shadow(0 0 5px #2DD4BF);transition:opacity .6s 1.2s}
+.fl{fill:#5b7380;font-size:10px}
+.arch.pre .nd{opacity:0;transform:translateY(12px)}
+.arch.pre .ln,.arch.pre .pk,.arch.pre .tie{opacity:0}
+.rg{stroke:url(#ringg);stroke-width:2.2;stroke-dasharray:8 6;fill:none}
+.st{stroke:#2a4a52;stroke-width:1.4}
+.rd{fill:#2a4a52;transition:fill .4s,filter .4s}
+.fs{fill:none;stroke:#2DD4BF;opacity:.3}
+.nd.on .rd{fill:#5eead4;filter:drop-shadow(0 0 8px #2DD4BF)}
+.nd.on .st{stroke:#2DD4BF}
+.hl3{fill:#bff7ee;font:700 11px 'Plus Jakarta Sans',sans-serif;letter-spacing:.14em}
+.l3{filter:drop-shadow(0 0 14px rgba(45,212,191,.45))}
+@media(prefers-reduced-motion:no-preference){.lyr{animation:lift 4.5s ease-in-out infinite}.lyr.b{animation-delay:-1.5s}.lyr.c{animation-delay:-3s}}
+@keyframes lift{50%{transform:translateY(-5px)}}
+.cap{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:16px;padding:18px 20px;border-radius:14px;background:rgba(45,212,191,.04);border:1px solid rgba(45,212,191,.18)}
+.cl{flex:1;min-width:0}.cl h3{margin-top:8px;font-size:19px}.cl p{margin-top:4px;color:var(--muted);font-size:14px}.cl .chips{margin-top:10px}
+.cr{display:flex;flex-direction:column;align-items:flex-end;gap:14px}
+.dots{display:flex;gap:8px}
+.dt{position:relative;width:9px;height:9px;padding:0;border:0;border-radius:99px;background:#2a3a46;cursor:pointer;transition:.3s}
+.dt::after{content:'';position:absolute;inset:-8px}
+.dt.on{width:26px;background:var(--teal);box-shadow:0 0 10px var(--teal)}
+.cb{display:flex;gap:10px}
+.fw.hl .front{border-color:rgba(45,212,191,.5);box-shadow:0 0 24px rgba(45,212,191,.12)}
+.sub2{margin-top:40px;font-size:14px;color:var(--muted);text-align:center}
+
+/* info boxes */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+.box{background:rgba(255,255,255,.02);border:1px solid var(--line);border-radius:14px;padding:20px 24px;transition:.3s}
+.box:hover{border-color:rgba(45,212,191,.4);background:rgba(45,212,191,.03)}
+.box h3{font-size:15px;color:var(--teal);margin-bottom:6px}
+.box p{font-size:14px;color:var(--muted)}
+
+/* sections */
+.sec{padding:84px 0 0}
+.cred{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:16px;margin-top:28px}
+.cred .box h3{color:var(--text);font-size:17px}
+.cred ul{list-style:none;margin-top:8px;font-size:14px;color:var(--muted)}
+.cred li{padding:3px 0}
+.stack{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:26px 40px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px}
+.stack h3{font-size:13px;color:#b6c6cf;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13px;padding:4px 12px;border-radius:99px;color:#c9f5ee;background:rgba(45,212,191,.08);border:1px solid rgba(45,212,191,.2)}
+.contact{margin-top:96px;padding:84px 0;text-align:center;background:radial-gradient(60% 90% at 50% 0%,rgba(45,212,191,.12),transparent 70%),var(--surface);border-top:1px solid var(--line)}
+blockquote{font-family:'Plus Jakarta Sans';font-size:clamp(18px,2.4vw,24px);font-weight:600;line-height:1.5;max-width:820px;margin:0 auto}
+.contact h2{margin-top:56px;font-size:clamp(22px,3vw,30px);font-weight:800}
+.cbtn{margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.copy{margin-top:56px;font-size:12px;color:#5b6d78}
+
+/* modal */
+.ov{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(3,6,9,.8);backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .3s}
+.ov.on{opacity:1;pointer-events:auto}
+.modal{position:relative;width:600px;max-width:100%;max-height:86vh;overflow-y:auto;background:#0E161D;border:1px solid rgba(45,212,191,.45);border-radius:18px;padding:32px 34px;box-shadow:0 0 60px rgba(45,212,191,.14);transform:scale(.9);transition:transform .35s cubic-bezier(.2,.8,.3,1)}
+.ov.on .modal{transform:none}
+.mb{display:inline-block;font-size:12px;font-weight:700;color:#041513;background:linear-gradient(135deg,var(--teal),var(--emerald));padding:4px 12px;border-radius:99px}
+.modal h3{margin-top:12px;font-size:24px;font-weight:800}
+.svc{font-size:13px;color:var(--teal);margin-top:2px}
+.modal>p{margin-top:12px;color:var(--muted);font-size:15px}
+.modal h4{margin:22px 0 10px;font-size:13px;color:#b6c6cf}
+.inc{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.inc div{font-size:13px;padding:12px;border-radius:10px;background:rgba(45,212,191,.06);border:1px solid rgba(45,212,191,.18)}
+.proof{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.02);transition:.2s}
+.proof:hover{border-color:var(--teal);box-shadow:0 0 22px rgba(45,212,191,.12)}
+.proof b{font-size:14px}.proof span{font-size:13px;color:var(--emerald);font-weight:600;text-align:right}
+.mx{position:absolute;top:16px;right:18px;width:32px;height:32px;border-radius:8px;border:1px solid #2a3a46;background:none;color:var(--muted);font-size:16px;cursor:pointer}
+.mx:hover{color:#fff;border-color:var(--teal)}
+.mcta{margin-top:26px}
+
+@media(max-width:1100px){.track::before{display:none}.row{display:flex;overflow-x:auto;padding:12px 4px 18px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}.fw{flex:0 0 152px;scroll-snap-align:start}}
+@media(max-width:900px){.cap{flex-direction:column;align-items:stretch}.cr{align-items:flex-start}.nav a:not(.btn){display:none}.hero .wrap{grid-template-columns:1fr}.portrait{order:-1;margin-bottom:44px}.tele{left:10px;bottom:-34px;width:min(262px,86%)}.metrics{grid-template-columns:repeat(2,1fr)}.cred,.two,.stack{grid-template-columns:1fr}.inc{grid-template-columns:1fr}.track::before{display:none}.pill{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fw,.dot,.ln{animation:none}.pk{display:none}.nd,.ln,.pk,.tie{transition:none}.fc{transition:none}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a href="#top" class="logo"><span>Sonali Ankita</span><span class="pill">AI Solutions Architect</span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#lifecycle">Lifecycle</a><a href="#outcomes">Outcomes</a><a href="case-studies.html">Case studies</a><a href="#stack">Stack</a>
+    <a href="#contact" class="btn btn-p">Book a Strategy Call</a>
+  </nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Ex-Deloitte Manager • IIM Kozhikode MBA • 7+ Years Global Delivery</span>
+    <h1>I turn AI ambition into production systems that <em>pay for themselves</em> — from C-suite strategy to a working agent, end to end.</h1>
+    <p class="sub">Helping enterprise leaders and high-growth teams deploy cost-efficient Agentic AI, Generative AI workflows, and predictive analytics across North America, UKI, Europe, and APAC.</p>
+    <div class="ctas"><a href="#lifecycle" class="btn btn-p">Work With Me</a><a href="case-studies.html" class="btn btn-g">Explore Proof of Work</a></div>
+    <p class="trust">Delivered impact across: Deloitte • IIM Kozhikode • Fortune 500 FMCG &amp; Pharma</p>
+  </div>
+  <div class="portrait">
+    <div class="frame"><b aria-hidden="true">SA</b><img src="headshot.jpg" alt="Portrait of Sonali Ankita" onerror="this.style.display='none'"></div>
+    <div class="tele" role="group" aria-label="Production agent telemetry">
+      <div class="th"><span class="dot" aria-hidden="true"></span>PRODUCTION AGENT TELEMETRY</div>
+      <div class="tr"><span>Monthly Inference</span><b class="g">$56.00 / mo</b></div>
+      <div class="tr"><span>Enterprise Impact</span><b>~$300K Verified</b></div>
+      <div class="tr"><span>Efficiency Gain</span><b>85% FTE Reduction</b></div>
+    </div>
+  </div>
+</div></section>
+
+<div class="wrap" id="outcomes"><dl class="metrics">
+  <div class="m"><b>$56/mo</b><span>Lowest production AI agent inference cost</span></div>
+  <div class="m"><b>~$300K</b><span>Measurable revenue impact delivered</span></div>
+  <div class="m"><b>85%</b><span>Reduction in total FTE hours</span></div>
+  <div class="m"><b>65%</b><span>Recruiter manual effort saved</span></div>
+  <div class="m"><b>4 Regions</b><span>Global delivery (NA, UKI, Europe, APAC)</span></div>
+</dl></div>
+
+<section class="life" id="lifecycle"><div class="wrap">
+  <h2>The AI lifecycle I deliver</h2>
+  <p class="lead">Seven stages, from the first leadership workshop to a system that keeps improving. Here is how the whole thing fits together, then explore each stage.</p>
+  <div class="arch" id="arch">
+    <div class="asc"><svg viewBox="0 0 1100 480" role="img" aria-label="Circular architecture of the AI lifecycle: seven stages from strategy through data, workflows, agents, model routing and prediction to enablement, looping back to strategy, around a three-layer system of data, agents and insights.">
+      <defs>
+        <linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#34D399"/></linearGradient>
+        <linearGradient id="ringg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2DD4BF"/><stop offset=".5" stop-color="#34D399"/><stop offset="1" stop-color="#2DD4BF"/></linearGradient>
+        <radialGradient id="plate" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#10262c"/><stop offset=".7" stop-color="#0b171d"/><stop offset="1" stop-color="#091217"/></radialGradient>
+        <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c7a73"/><stop offset="1" stop-color="#14594f"/></linearGradient>
+      </defs>
+      <ellipse cx="550" cy="280" rx="482" ry="186" fill="#060d12" stroke="#13262d"/>
+      <ellipse cx="550" cy="262" rx="482" ry="186" fill="url(#plate)" stroke="#21424b"/>
+      <ellipse cx="550" cy="262" rx="440" ry="166" fill="none" stroke="#12262d" stroke-dasharray="2 7"/>
+      <ellipse cx="550" cy="264" rx="400" ry="150" fill="none" stroke="#000" stroke-width="7" opacity=".45"/>
+      <ellipse class="ln rg" cx="550" cy="250" rx="400" ry="150"/>
+      <text class="fl" x="550" y="436" text-anchor="middle">↻ continuous improvement loop: stage 7 feeds stage 1</text>
+      <g class="lyr a"><path d="M420 318 v14 a130 30 0 0 0 260 0 v-14" fill="#091b21" stroke="#1d3d46"/>
+        <g class=""><ellipse cx="550" cy="318" rx="130" ry="30" fill="#0f3338" stroke="#2f6b73"/><text class="hl3" x="550" y="322" text-anchor="middle">DATA</text></g></g>
+      <g class="lyr b"><path d="M420 270 v14 a130 30 0 0 0 260 0 v-14" fill="#091b21" stroke="#1d3d46"/>
+        <g class=""><ellipse cx="550" cy="270" rx="130" ry="30" fill="#12454a" stroke="#2f6b73"/><text class="hl3" x="550" y="274" text-anchor="middle">AGENTS</text></g></g>
+      <g class="lyr c"><path d="M420 222 v14 a130 30 0 0 0 260 0 v-14" fill="#091b21" stroke="#1d3d46"/>
+        <g class="l3"><ellipse cx="550" cy="222" rx="130" ry="30" fill="url(#top)" stroke="#2f6b73"/><text class="hl3" x="550" y="226" text-anchor="middle">INSIGHTS</text></g></g>
+      <circle class="pk" r="4"><animateMotion dur="16s" begin="0s" repeatCount="indefinite" path="M950 250A400 150 0 1 1 150 250A400 150 0 1 1 950 250Z"/></circle>
+      <circle class="pk" r="4"><animateMotion dur="16s" begin="-5.3s" repeatCount="indefinite" path="M950 250A400 150 0 1 1 150 250A400 150 0 1 1 950 250Z"/></circle>
+      <circle class="pk" r="4"><animateMotion dur="16s" begin="-10.6s" repeatCount="indefinite" path="M950 250A400 150 0 1 1 150 250A400 150 0 1 1 950 250Z"/></circle>
+      <g transform="translate(550 54) scale(0.90)"><g class="nd" data-s="0" style="--d:0" tabindex="0" role="button" aria-label="Stage 1: Strategy &amp; governance">
+        <ellipse class="fs" cx="0" cy="46" rx="15" ry="5"/><line class="st" x1="0" y1="30" x2="0" y2="46"/><circle class="rd" cx="0" cy="46" r="4.5"/>
+        <rect class="bx" x="-100" y="-30" width="200" height="60" rx="14"/>
+        <circle cx="-76" cy="0" r="12" fill="url(#cg)"/><text class="cn" x="-76" y="4" text-anchor="middle">1</text>
+        <text class="tt" x="-58" y="-3">Strategy &amp; governance</text><text class="ss" x="-58" y="14">Use cases · guardrails</text>
+      </g></g>
+      <g transform="translate(863 110) scale(0.93)"><g class="nd" data-s="1" style="--d:1" tabindex="0" role="button" aria-label="Stage 2: Data foundation">
+        <ellipse class="fs" cx="0" cy="46" rx="15" ry="5"/><line class="st" x1="0" y1="30" x2="0" y2="46"/><circle class="rd" cx="0" cy="46" r="4.5"/>
+        <rect class="bx" x="-100" y="-30" width="200" height="60" rx="14"/>
+        <circle cx="-76" cy="0" r="12" fill="url(#cg)"/><text class="cn" x="-76" y="4" text-anchor="middle">2</text>
+        <text class="tt" x="-58" y="-3">Data foundation</text><text class="ss" x="-58" y="14">Azure · Spark · Databricks</text>
+      </g></g>
+      <g transform="translate(237 110) scale(0.93)"><g class="nd" data-s="6" style="--d:6" tabindex="0" role="button" aria-label="Stage 7: Enable &amp; evolve">
+        <ellipse class="fs" cx="0" cy="46" rx="15" ry="5"/><line class="st" x1="0" y1="30" x2="0" y2="46"/><circle class="rd" cx="0" cy="46" r="4.5"/>
+        <rect class="bx" x="-100" y="-30" width="200" height="60" rx="14"/>
+        <circle cx="-76" cy="0" r="12" fill="url(#cg)"/><text class="cn" x="-76" y="4" text-anchor="middle">7</text>
+        <text class="tt" x="-58" y="-3">Enable &amp; evolve</text><text class="ss" x="-58" y="14">Training · monitoring</text>
+      </g></g>
+      <g transform="translate(160 237) scale(1.01)"><g class="nd" data-s="5" style="--d:5" tabindex="0" role="button" aria-label="Stage 6: Predict &amp; simulate">
+        <ellipse class="fs" cx="0" cy="46" rx="15" ry="5"/><line class="st" x1="0" y1="30" x2="0" y2="46"/><circle class="rd" cx="0" cy="46" r="4.5"/>
+        <rect class="bx" x="-100" y="-30" width="200" height="60" rx="14"/>
+        <circle cx="-76" cy="0" r="12" fill="url(#cg)"/><text class="cn" x="-76" y="4" text-anchor="middle">6</text>
+        <text class="tt" x="-58" y="-3">Predict &amp; simulate</text><text class="ss" x="-58" y="14">Survival · simulation</text>
+      </g></g>
+      <g transform="translate(940 237) scale(1.01)"><g class="nd" data-s="2" style="--d:2" tabindex="0" role="button" aria-label="Stage 3: Workflow / MVP">
+        <ellipse class="fs" cx="0" cy="46" rx="15" ry="5"/><line class="st" x1="0" y1="30" x2="0" y2="46"/><circle class="rd" cx="0" cy="46" r="4.5"/>
+        <rect class="bx" x="-100" y="-30" width="200" height="60" rx="14"/>
+        <circle cx="-76" cy="0" r="12" fill="url(#cg)"/><text class="cn" x="-76" y="4" text-anchor="middle">3</text>
+        <text class="tt" x="-58" y="-3">Workflow / MVP</text><text class="ss" x="-58" y="14">n8n · Power Automate</text>
+      </g></g>
+      <g transform="translate(724 339) scale(1.07)"><g class="nd" data-s="3" style="--d:3" tabindex="0" role="button" aria-label="Stage 4: Agent orchestration">
+        <ellipse class="fs" cx="0" cy="46" rx="15" ry="5"/><line class="st" x1="0" y1="30" x2="0" y2="46"/><circle class="rd" cx="0" cy="46" r="4.5"/>
+        <rect class="bx" x="-100" y="-30" width="200" height="60" rx="14"/>
+        <circle cx="-76" cy="0" r="12" fill="url(#cg)"/><text class="cn" x="-76" y="4" text-anchor="middle">4</text>
+        <text class="tt" x="-58" y="-3">Agent orchestration</text><text class="ss" x="-58" y="14">LangGraph · LangChain</text>
+      </g></g>
+      <g transform="translate(376 339) scale(1.07)"><g class="nd" data-s="4" style="--d:4" tabindex="0" role="button" aria-label="Stage 5: Model routing">
+        <ellipse class="fs" cx="0" cy="46" rx="15" ry="5"/><line class="st" x1="0" y1="30" x2="0" y2="46"/><circle class="rd" cx="0" cy="46" r="4.5"/>
+        <rect class="bx" x="-100" y="-30" width="200" height="60" rx="14"/>
+        <circle cx="-76" cy="0" r="12" fill="url(#cg)"/><text class="cn" x="-76" y="4" text-anchor="middle">5</text>
+        <text class="tt" x="-58" y="-3">Model routing</text><text class="ss" x="-58" y="14">Right model per task</text>
+      </g></g>
+    </svg></div>
+    <div class="cap" aria-live="polite">
+      <div class="cl"><span class="mb" id="cs"></span><h3 id="cti"></h3><p id="cd"></p><div class="chips" id="cc"></div></div>
+      <div class="cr"><div class="dots" id="dots"></div><div class="cb"><button class="btn btn-g" id="pp" type="button">Pause</button><button class="btn btn-p" id="co" type="button">See stage details</button></div></div>
+    </div>
+  </div>
+  <p class="sub2">Explore each stage below. Hover a card to see the tools, then click a tool to open it.</p>
+  <div class="track"><div class="row" id="row"></div></div>
+  <div class="two">
+    <div class="box"><h3>Industries</h3><p>FMCG/CPG, Pharmaceuticals, Manufacturing, E-commerce and Consulting.</p></div>
+    <div class="box"><h3>Regions</h3><p>North America, UKI, Europe and APAC, from C-suite workshops to production systems.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="credibility"><div class="wrap">
+  <h2>Credibility and recognition</h2>
+  <div class="cred">
+    <div class="box"><h3>Deloitte</h3><p>7+ years, Manager</p><ul><li>2× President’s Bonus Award, top 3% of performers</li><li>Move the Dot Awards</li><li>Young Leader Award</li></ul></div>
+    <div class="box"><h3>IIM Kozhikode</h3><p>Firm-sponsored EPGP MBA; DriWe Women Leadership Programme</p></div>
+    <div class="box"><h3>Elevante AI</h3><p>AI Practitioner &amp; Workflow Educator</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="stack"><div class="wrap">
+  <h2>Technical toolkit</h2>
+  <div class="stack" id="stackbox"></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <blockquote>“AI is not a one-time implementation, but a continuous evolution — building solutions that are strategically aligned, technically robust, commercially viable and designed to deliver measurable outcomes.”</blockquote>
+  <h2>Let’s turn your AI opportunity into a working, measurable system.</h2>
+  <div class="cbtn">
+    <a class="btn btn-g" href="https://www.linkedin.com/in/your-handle" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn btn-g" href="mailto:you@example.com">Email</a>
+    <a class="btn btn-p" href="https://calendly.com/your-handle" target="_blank" rel="noopener">Book a 1:1 Discovery Call</a>
+  </div>
+  <p class="copy">© <span id="yr"></span> Sonali Ankita. All rights reserved.</p>
+</div></section>
+</main>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="modal"><button class="mx" id="mx" aria-label="Close">&#x2715;</button><div id="mc"></div></div></div>
+
+<script>
+const I={
+target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>',
+db:'<ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>',
+zap:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+net:'<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5 6 17M12 11.5l6 5.5"/>',
+gauge:'<path d="M4 18a9 9 0 1 1 16 0"/><path d="M12 14l4-5"/><circle cx="12" cy="15" r="1.2"/>',
+chart:'<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>',
+loop:'<path d="M21 12a9 9 0 0 1-15.5 6.2M3 12A9 9 0 0 1 18.5 5.8M18.5 2v4h-4M5.5 22v-4h4"/>'};
+const S=[
+{ic:'target',t:'Align on strategy',tag:'AI Strategy Workshop',bt:'Strategy',tools:['Use cases','Roadmap','Governance'],
+ d:'Align C-suite & leadership on high-ROI AI use cases, roadmap, and governance.',
+ inc:['High-ROI use case shortlist','A phased roadmap your team can own','Governance and risk guardrails'],
+ proof:['AI Strategy for Global Pharma','C-suite enablement, 2 regions','case-studies.html#pharma-enablement'],chips:['Claude','Copilot','Custom GPTs','OpenAI']},
+{ic:'db',t:'Build the data foundation',tag:'Enterprise BI & Big Data',bt:'Data',tools:['Azure pipelines','Executive BI','Big data'],
+ d:'Azure data pipelines and executive analytics so AI has solid data to run on.',
+ inc:['Pipelines on Azure, Databricks or Spark','Executive dashboards in Power BI or Tableau','Analytics across business functions'],
+ proof:['Enterprise BI & Big Data','7 business functions automated','case-studies.html#enterprise-bi'],chips:['Azure (Data Factory, Synapse)','Databricks','Spark/PySpark','Airflow','Power BI','Tableau']},
+{ic:'zap',t:'Prototype fast',tag:'Implementation Sprint',bt:'Sprint',tools:['Working MVP','AI workflow','Weeks, not months'],
+ d:'Rapidly prototype and deploy a working AI workflow or MVP in weeks, not months.',
+ inc:['A working workflow or MVP','Handover and team walkthrough','A clear path from pilot to production'],
+ proof:['AI Candidate Sourcing Engine','Up to 65% less manual effort','case-studies.html#candidate-sourcing'],chips:['n8n','Power Automate','Power Apps','Streamlit','OpenAI']},
+{ic:'net',t:'Architect the agents',tag:'Agent Architecture & Orchestration',bt:'Agents',tools:['Multi-agent design','LangGraph','n8n'],
+ d:'End-to-end design of multi-agent systems using LangGraph, LangChain, and n8n.',
+ inc:['Agent roles, tools and hand-offs mapped','Build with LangGraph, LangChain and n8n','Monitoring and failure handling'],
+ proof:['Enterprise Intelligence Engine','8 APAC regions • ~$300K impact','case-studies.html#intelligence-engine'],chips:['LangGraph','LangChain','n8n','Claude','Gemini']},
+{ic:'gauge',t:'Optimize cost',tag:'Cost-Efficient LLM Engineering',bt:'Cost',tools:['Token usage','Model routing','Inference cost'],
+ d:'Optimize token usage, model routing, and inference costs for production scale.',
+ inc:['Token usage audit','Model routing to the cheapest model that works','Inference cost tracking'],
+ proof:['Enterprise Intelligence Engine','$56/mo inference','case-studies.html#intelligence-engine'],chips:['OpenAI','Claude','Gemini','LangChain']},
+{ic:'chart',t:'Predict and simulate',tag:'Predictive analytics',bt:'Predict',tools:['Survival models','Simulation','Sentiment'],
+ d:'Test strategies in simulation before spending on them, using survival analysis and agent-based models.',
+ inc:['Retention strategies tested before spend','Survival analysis and sentiment signals','Results leaders can act on'],
+ proof:['Attrition Agent-Based Simulation','~10% better retention • ~20% cost saved','case-studies.html#attrition-simulation'],chips:['Python','Scikit-learn','Mesa','PyTorch','TensorFlow']},
+{ic:'loop',t:'Enable and evolve',tag:'Continuous evolution',bt:'Evolve',tools:['Team training','Workflows','Elevante AI'],
+ d:'Hands-on enablement so your team can run and improve the system after the engagement ends.',
+ inc:['Hands-on training for your team','Workflows people can maintain themselves','A plan to improve as needs change'],
+ proof:['Elevante AI','AI Practitioner & Workflow Educator','#credibility'],chips:['n8n','Custom GPTs','Copilot','Claude']}];
+
+const row=document.getElementById('row');
+S.forEach((s,i)=>{
+  const w=document.createElement('div');w.className='fw';w.tabIndex=0;w.setAttribute('role','button');w.setAttribute('aria-label','Stage '+(i+1)+': '+s.t);
+  w.innerHTML=`<div class="fc"><div class="face front"><div class="num">${i+1}</div>
+  <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[s.ic]}</svg>
+  <div class="ct">${s.t}</div><div class="tag">${s.tag}</div><div class="hint">&#x21BA; hover to flip</div></div>
+  <div class="face back"><div class="bt">${s.bt}</div><div class="tools">${s.tools.map(t=>`<button class="tb" data-i="${i}">${t}</button>`).join('')}</div><div class="bc" data-c="1">&#x21BA; flip back</div></div></div>`;
+  row.appendChild(w);
+});
+row.addEventListener('click',e=>{
+  const b=e.target.closest('.tb'),c=e.target.closest('[data-c]'),w=e.target.closest('.fw');
+  if(b){e.stopPropagation();openM(+b.dataset.i);return}
+  if(c){w.classList.remove('on');return}
+  if(w){const was=w.classList.contains('on');document.querySelectorAll('.fw').forEach(x=>x.classList.remove('on'));if(!was)w.classList.add('on')}
+});
+row.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('fw')){e.preventDefault();openM([...row.children].indexOf(e.target))}});
+
+const ov=document.getElementById('ov');let opener=null;
+function openM(i){
+  const s=S[i];opener=document.activeElement;
+  document.getElementById('mc').innerHTML=`<span class="mb">Stage ${i+1} of 7</span><h3 id="mt">${s.t}</h3><div class="svc">${s.tag}</div><p>${s.d}</p>
+  <h4>What’s included</h4><div class="inc">${s.inc.map(x=>`<div>${x}</div>`).join('')}</div>
+  <h4>Proof of work</h4><a class="proof" href="${s.proof[2]}"><b>${s.proof[0]}</b><span>${s.proof[1]}</span></a>
+  <h4>Tools I use</h4><div class="chips">${s.chips.map(c=>`<span class="chip">${c}</span>`).join('')}</div>
+  <a class="btn btn-p mcta" href="#contact" data-go="1">Book a Strategy Call</a>`;
+  ov.classList.add('on');document.getElementById('mx').focus();
+}
+function closeM(){ov.classList.remove('on');if(opener)opener.focus()}
+document.getElementById('mx').addEventListener('click',closeM);
+ov.addEventListener('click',e=>{if(e.target===ov||e.target.closest('[data-go]'))closeM()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.classList.contains('on'))closeM()});
+
+const stack={'AI & Agents':['OpenAI','Claude','Gemini','Copilot','LangChain','LangGraph','Custom GPTs'],'Automation':['n8n','Power Automate','Power Apps'],'Cloud & Data':['Azure (Data Factory, Synapse)','AWS','Databricks','Spark/PySpark','Airflow'],'ML, BI & Code':['Python','SQL','Scala','PyTorch','TensorFlow','Scikit-learn','Mesa','Power BI','Tableau','Streamlit']};
+const sb=document.getElementById('stackbox');
+Object.entries(stack).forEach(([g,a])=>{const d=document.createElement('div');d.innerHTML=`<h3>${g}</h3><div class="chips">${a.map(x=>`<span class="chip">${x}</span>`).join('')}</div>`;sb.appendChild(d)});
+
+/* architecture animation */
+const arch=document.getElementById('arch'),nodes=[...arch.querySelectorAll('.nd')],dots=document.getElementById('dots');
+let cur=0,user=false,hov=false,vis=false;
+arch.classList.add('pre');
+S.forEach((_,i)=>{const b=document.createElement('button');b.type='button';b.className='dt';b.setAttribute('aria-label','Go to stage '+(i+1));b.onclick=()=>pick(i);dots.appendChild(b)});
+function setA(i){cur=i;const s=S[i];
+  nodes.forEach(n=>n.classList.toggle('on',+n.dataset.s===i));
+  [...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i));
+  document.querySelectorAll('#row .fw').forEach((w,k)=>w.classList.toggle('hl',k===i));
+  document.getElementById('cs').textContent='Stage '+(i+1)+' of 7';
+  document.getElementById('cti').textContent=s.t;
+  document.getElementById('cd').textContent=s.d;
+  document.getElementById('cc').innerHTML=s.chips.slice(0,5).map(c=>`<span class="chip">${c}</span>`).join('')}
+const pp=document.getElementById('pp');
+function pick(i){user=true;pp.textContent='Play';setA(i)}
+pp.onclick=()=>{user=!user;pp.textContent=user?'Play':'Pause'};
+document.getElementById('co').onclick=()=>openM(cur);
+nodes.forEach(n=>{
+  n.addEventListener('mouseenter',()=>{hov=true;setA(+n.dataset.s)});
+  n.addEventListener('mouseleave',()=>{hov=false});
+  n.addEventListener('click',()=>pick(+n.dataset.s));
+  n.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(+n.dataset.s)}});
+});
+setInterval(()=>{if(!user&&!hov&&vis)setA((cur+1)%7)},3200);
+
+if(matchMedia('(hover:hover)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const box=arch.querySelector('.asc'),sv=box.querySelector('svg');
+  box.addEventListener('mousemove',e=>{const r=box.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;sv.style.transform=`rotateX(${(-y*5).toFixed(2)}deg) rotateY(${(x*7).toFixed(2)}deg)`});
+  box.addEventListener('mouseleave',()=>{sv.style.transform=''});
+}
+setA(0);
+if('IntersectionObserver' in window){
+  new IntersectionObserver(es=>es.forEach(e=>{vis=e.isIntersecting;if(vis)arch.classList.remove('pre')}),{threshold:.25}).observe(arch);
+}else{vis=true;arch.classList.remove('pre')}
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
